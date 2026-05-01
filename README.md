@@ -12,3 +12,8 @@ A Python GUI-based number guessing game with difficulty levels, smart hint syste
 ## Tech Stack
 - Python
 - Tkinter
+  
+## How to Run
+1. Download the repository
+2. Run the Python file:
+   python number_guessing_game.py
